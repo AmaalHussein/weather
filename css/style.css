@@ -1,0 +1,522 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body {
+  overflow-x: hidden;
+}
+
+
+@font-face {
+    font-family: font;
+    src: url("../Roboto/Roboto-VariableFont_wdth\,wght.ttf");
+}
+/* a:focus {
+    outline: thin dotted;
+} */
+.blues {
+    color: #009ad8;
+}
+
+.color {
+    color: #bfc1c8;
+}
+
+
+/* nav bar */
+nav {
+    background: #1e202b;
+    color: white;
+}
+
+.navbar_brand {
+    color: white;
+}
+
+.navbar_brand h1 {
+    font-size: 1.1428571429em;
+    margin-bottom: 0;
+}
+
+.navbar_brand small {
+    font-size: 0.7142857143em;
+    color: #bfc1c8;
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show {
+    color: white;
+}
+
+.nav-link {
+    color: white;
+}
+
+.container.nav_bar {
+    padding-right: 0px;
+    padding-block: 40px;
+
+}
+
+.container.nav_bar ul li {
+    padding-left: 30px;
+}
+
+.navbar-nav .nav-link {
+    padding-block: 5px;
+    padding-inline: 30px;
+    border: 2px solid transparent;
+    border-radius: 30px;
+    color: white;
+    transition: all 0.3s ease;
+
+}
+
+
+.navbar-nav .nav-link:hover {
+    border: 2px solid #009ad8;
+    color: #009ad8;
+
+}
+
+
+.navbar-nav .nav-link.active {
+    border: 2px solid #009ad8;
+    color: #009ad8;
+
+}
+ @media (max-width: 991px) {
+
+  .navbar-collapse {
+    background-color: #1e202b;
+    border-radius: 0;
+    
+    width: 100vw;
+    margin-top: 15px;
+    
+ 
+  }
+
+  .navbar-nav {
+    width: 100%;
+    background-color: #2b2e3b;
+    border-radius: 10px;
+    overflow: hidden;
+   /* margin-right: 100px; */
+   
+
+  }
+
+  .navbar-nav .nav-item {
+    border-bottom: 1px solid #3b3e4a;
+  }
+
+  .navbar-nav .nav-item:last-child {
+    border-bottom: none;
+  }
+
+  .navbar-nav .nav-link {
+    display: block;
+    text-align: center;
+    color: white;
+    padding: 15px 0;
+    background-color: #2b2e3b;
+    border: none;
+    border-radius: 0;
+    transition: none;
+  }
+
+  .navbar-nav .nav-link:hover {
+    background-color: #2b2e3b;
+    color: white;
+    border: none;
+  }
+
+  .navbar-nav .nav-link.active {
+    color: #009ad8;
+    border: none;
+  }
+
+
+  /* أيقونة التلت شرط */
+.navbar-toggler {
+  border: 2px solid transparent;
+  border-radius: 50%;
+  padding: 8px;
+  transition: all 0.3s ease;
+  outline: none;
+  box-shadow: none;
+}
+
+/* يظهر البوردر الأزرق عند الـ hover */
+.navbar-toggler:hover {
+  border-color: #009ad8;
+}
+
+/* لما الزر يتفتح (focus أو active) يشيل البوردر */
+.navbar-toggler:focus:not(:hover),
+.navbar-toggler:active:not(:hover) {
+  border-color: transparent !important;
+  box-shadow: none !important;
+  outline: none !important;
+}
+
+/* الأيقونة نفسها */
+.navbar-toggler-icon {
+  filter: invert(1);
+  width: 25px;
+  height: 25px;
+}
+
+} 
+
+
+
+
+/* content */
+.content {
+    background-image: url("../img/banner.png");
+    background-size: cover;
+    padding: 70px 0;
+    min-height: 350px;
+}
+
+/* form */
+.find-location {
+    position: relative;
+    margin-bottom: 70px;
+}
+
+.find-location input[type="text"] {
+    width: 100%;
+    padding: 20px 50px 20px 20px;
+    background: #1e202b;
+    color: white;
+}
+
+form input,
+form textarea,
+form select {
+    border: none;
+
+    border-radius: 30px;
+}
+
+.find-location input[type="submit"],
+.find-location input[type="button"] {
+    position: absolute;
+    top: 5px;
+    right: 5px;
+    bottom: 5px;
+    padding: 0 40px;
+}
+
+.button,
+form input[type="submit"],
+form input[type="button"],
+form button,
+form input[type="reset"] {
+    border: none;
+    background: #009ad8;
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: white;
+}
+
+
+
+
+
+body {
+    background-color: #1e202b;
+}
+
+
+
+/* card 1 */
+.card {
+    background: #323544;
+    padding-bottom: 20px;
+}
+
+.weather_row {
+
+    border-radius: 10px;
+    margin-top: -150px;
+    margin-bottom: 50px;
+    color: white;
+}
+
+.clear {
+
+    margin: 20px 0;
+}
+
+.num {
+    font-size: 80px;
+    margin-right: 30px;
+    font-weight: 700;
+}
+
+.location {
+    font-weight: 600;
+}
+
+
+.degree img {
+    width: 25%;
+}
+
+.card-header {
+    background-color: #0000001a;
+}
+
+.forecast_container {
+    width: 100%;
+    background: #323544;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    width: 100% 940px;
+    overflow: hidden;
+    border-radius: 10px;
+    margin-top: -150px;
+    margin-bottom: 50px;
+}
+
+/* card 2*/
+.card2 {
+    margin-bottom: 20px;
+}
+
+.card2 small {
+    font-size: 14px;
+}
+
+.card2 .degree {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.card2 .custom {
+    margin: 20px 0;
+}
+
+.color_card {
+    background-color: #262936;
+}
+
+/* footer */
+.site-footer {
+    background: #262936;
+    padding: 50px 0;
+}
+
+
+
+.footer {
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+
+
+.site-footer .subscribe-form {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+
+.site-footer .subscribe-form input[type="text"] {
+    padding: 20px 100px 20px 20px;
+    background: #1e202b;
+    width: 100%;
+    color: white;
+}
+
+form input,
+form textarea,
+form select {
+    outline: none;
+    border: none;
+    padding: 10px;
+    border-radius: 30px;
+}
+
+form input,
+form textarea,
+form select {
+    outline: none;
+    border: none;
+    border-radius: 30px;
+}
+
+button,
+input {
+    line-height: normal;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+    font-size: 100%;
+    margin: 0;
+    vertical-align: baseline;
+}
+
+.site-footer .subscribe-form input[type="submit"] {
+    position: absolute;
+    right: 5px;
+    top: 5px;
+    bottom: 5px;
+}
+
+.button,
+form input[type="submit"],
+form input[type="button"],
+form button,
+form input[type="reset"] {
+    border: none;
+    background: #009ad8;
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: white;
+}
+
+button,
+input,
+select,
+textarea {
+    font-family: inherit;
+    font-size: 100%;
+    margin: 0;
+    vertical-align: baseline;
+}
+
+
+
+.site-footer .social-links a {
+ padding-block:1px ;
+ padding-inline: 10px;
+    display: inline-block;
+    border-radius: 50%;
+    background: #1e202b;
+    color: #009ad8;
+    text-align: center;
+    line-height: 2;
+    transition:all 0.3s ;
+ 
+    font-size: 1.4285714286em;
+}
+.site-footer .social-links a i{
+    font-size: 20px;
+}
+.site-footer .social-links a:hover {
+    background: #009ad8;
+    color: white;
+}
+
+/* ********************************************************************** */
+
+/* contect */
+.container_contact {
+    margin-right: auto;
+    margin-left: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.container_contact .breadcrumb {
+    background: #262936;
+    border-radius: 40px;
+    padding: 20px 30px;
+
+    font-size: 0.9285714286em;
+}
+.container_contact .breadcrumb a {
+    color: #bfc1c8;
+    background: transparent;
+     text-decoration: none;
+}
+
+.fullwidth-block {
+    padding: 70px 0;
+}
+.contact-details {
+    background: #262936;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.contact-details .map {
+    border-top-left-radius: 10px;
+    border-top-right-radius: 10px;
+}
+
+.map {
+    height: 220px;
+}
+.contact-details .contact-info {
+    padding: 20px;
+}
+.contact-details address {
+    padding-left: 30px;
+    position: relative;
+}
+
+address {
+    font-style: normal;
+}
+.contact-details address img {
+    position: absolute;
+    left: 0;
+    top: 0;
+}
+
+
+.contact-details a img {
+    margin-right: 10px;
+    vertical-align: middle;
+}
+
+.fullwidth-block .section-title {
+    font-size: 36px;
+    font-size: 2.5714285714em;
+    font-weight: 400;
+    color: white;
+    margin: 0 0 20px;
+}
+.contact-form .row {
+    margin: 0 -5px;
+}
+.contact-form [class*="col"] {
+    padding: 0 5px;
+}
+.contact-form input:not([type="submit"]), .contact-form textarea {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 10px;
+    color: white;
+    border: 2px solid #393c48;
+    background: transparent;
+}
+
+form input, form textarea, form select {
+    outline: none;
+    border-radius: 30px;
+}
+.contact-form textarea {
+    min-height: 150px;
+}
+.contact-form input:not([type="submit"]):hover, .contact-form input:not([type="submit"]):focus, .contact-form textarea:hover, .contact-form textarea:focus {
+    border-color: #009ad8;
+}
+.contact-form input:not([type="submit"]):hover, .contact-form input:not([type="submit"]):focus, .contact-form textarea:hover, .contact-form textarea:focus {
+    border-color: #009ad8;
+}
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
